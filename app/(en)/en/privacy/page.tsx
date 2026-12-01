@@ -13,8 +13,8 @@ export default function PrivacyPageEN() {
   return (
     <>
       <Navbar />
-      <main className="pt-28 pb-16 px-4 sm:pt-32 sm:pb-20 sm:px-6 bg-background min-h-screen">
-        <div className="max-w-4xl mx-auto prose prose-primary">
+      <main className="pt-28 pb-16 px-4 sm:pt-36 sm:pb-24 sm:px-6 bg-background min-h-screen">
+        <div className="mx-auto max-w-4xl rounded-[28px] bg-white p-6 shadow-card sm:p-12 prose prose-primary">
           <h1 className="font-genty text-3xl sm:text-5xl font-medium mb-6 text-gray-900">Privacy Policy for Tilk</h1>
 
           <p className="text-gray-500 text-base sm:text-lg mb-12"><strong>Last updated: December 22, 2025</strong></p>
