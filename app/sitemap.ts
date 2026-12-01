@@ -10,6 +10,8 @@ function priorityFor(path: string): number {
   return 0.6
 }
 
+export const dynamic = 'force-static'
+
 export default function sitemap(): MetadataRoute.Sitemap {
   const now = new Date()
   const entries: MetadataRoute.Sitemap = []

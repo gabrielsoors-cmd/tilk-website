@@ -5,12 +5,12 @@ import { buildMetadata } from '@/lib/seo'
 
 export const metadata = buildMetadata({
   path: 'contact',
-  lang: 'en',
-  title: 'Contact - Tilk',
-  description: 'Contact us with questions about Tilk. We respond within 24 hours.',
+  lang: 'sv',
+  title: 'Kontakt - Tilk',
+  description: 'Kontakta oss för frågor om Tilk. Vi svarar inom 24 timmar.',
 })
 
-export default function ContactPageEN() {
+export default function ContactPage() {
   return (
     <>
       <Navbar />
@@ -20,16 +20,16 @@ export default function ContactPageEN() {
           <div className="grid lg:grid-cols-2 gap-10 items-center mb-14 sm:mb-16">
             <div className="text-center lg:text-left">
               <h1 className="font-genty text-3xl sm:text-5xl md:text-6xl font-medium mb-4 sm:mb-6 text-gray-900">
-                Contact us
+                Kontakta oss
               </h1>
               <p className="text-base sm:text-xl text-gray-600 max-w-2xl mx-auto lg:mx-0">
-                Have questions about Tilk? We're happy to help. Response time within 24 hours.
+                Har du frågor om Tilk? Vi hjälper dig gärna. Svarstid inom 24 timmar.
               </p>
             </div>
             <div className="max-w-[260px] sm:max-w-sm mx-auto lg:max-w-none">
               <Image
-                src="/images/tilk-kontakt-kaffebord.png"
-                alt="A calm conversation over coffee after a meeting"
+                src="/images/tilk-kontakt-kaffebord.webp"
+                alt="Ett lugnt samtal vid kaffebordet efter ett möte"
                 width={1122}
                 height={1402}
                 sizes="(max-width: 1024px) 100vw, 560px"
@@ -47,9 +47,9 @@ export default function ContactPageEN() {
                   <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" />
                 </svg>
               </div>
-              <h2 className="text-xl sm:text-2xl font-bold mb-3 text-gray-900">General inquiries</h2>
+              <h2 className="text-xl sm:text-2xl font-bold mb-3 text-gray-900">Allmänna frågor</h2>
               <p className="text-gray-600 mb-6">
-                Questions about the app, pricing, features or technical support.
+                Frågor om appen, priser, funktioner eller teknisk support.
               </p>
               <a
                 href="mailto:contact@tilk.app"
@@ -68,7 +68,7 @@ export default function ContactPageEN() {
               </div>
               <h2 className="text-xl sm:text-2xl font-bold mb-3 text-gray-900">Enterprise</h2>
               <p className="text-gray-600 mb-6">
-                Business solutions, custom templates and dedicated support.
+                Företagslösningar, custom templates och dedikerad support.
               </p>
               <a
                 href="mailto:enterprise@tilk.app"
@@ -81,9 +81,9 @@ export default function ContactPageEN() {
 
           {/* Additional Info */}
           <div className="bg-white border border-gray-200 rounded-card p-6 sm:p-8 text-center">
-            <h2 className="text-xl sm:text-2xl font-bold mb-4 text-gray-900">Social media</h2>
+            <h2 className="text-xl sm:text-2xl font-bold mb-4 text-gray-900">Sociala medier</h2>
             <p className="text-gray-600 mb-6">
-              Follow us for updates and tips about Tilk.
+              Följ oss för uppdateringar och tips om Tilk.
             </p>
             <div className="flex justify-center gap-6">
               {/* Instagram */}
@@ -128,7 +128,7 @@ export default function ContactPageEN() {
           </div>
         </div>
       </main>
-      <Footer lang="en" />
+      <Footer lang="sv" />
     </>
   )
 }

@@ -199,7 +199,7 @@ export default function Hero({ lang }: HeroProps) {
             className="relative max-w-[280px] sm:max-w-sm lg:max-w-none mx-auto mt-10 sm:mt-8 lg:mt-0"
           >
             <Image
-              src="/images/tilk-hero-produktivitetskaos.png"
+              src="/images/tilk-hero-produktivitetskaos.webp"
               alt={t.heroImageAlt}
               width={1122}
               height={1402}

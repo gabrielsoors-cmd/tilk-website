@@ -1,9 +1,12 @@
 /** @type {import('next').NextConfig} */
 const nextConfig = {
+  // Static export: the site is plain files (no server), so it can be hosted
+  // anywhere (Cloudflare, statichost, GitHub Pages...) without server code.
+  output: 'export',
   images: {
-    // Let Next/Vercel resize and convert images (AVIF/WebP) instead of
-    // serving the multi-megabyte originals from /public as they are.
-    formats: ['image/avif', 'image/webp'],
+    // No image server in a static export. Images are pre-optimized (WebP)
+    // in /public/images instead.
+    unoptimized: true,
   },
 }
 
