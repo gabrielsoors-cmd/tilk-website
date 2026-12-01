@@ -49,7 +49,7 @@ export default function EnterprisePage() {
               {/* Right: Image */}
               <div className="relative max-w-[260px] sm:max-w-sm lg:max-w-none mx-auto mt-4 lg:mt-0">
                 <Image
-                  src="/images/tilk-enterprise-mote-tva-personer.png"
+                  src="/images/tilk-enterprise-mote-tva-personer.webp"
                   alt="Två kollegor i ett företagsmöte som dokumenteras av Tilk"
                   width={1122}
                   height={1402}
@@ -133,7 +133,7 @@ export default function EnterprisePage() {
               {/* Image */}
               <div className="max-w-[300px] sm:max-w-sm lg:max-w-none mx-auto order-2 lg:order-1">
                 <Image
-                  src="/images/tilk-smartwatch-antecknare.png"
+                  src="/images/tilk-smartwatch-antecknare.webp"
                   alt="Tilk på Apple Watch under ett möte on-the-go"
                   width={1376}
                   height={768}
