@@ -1,11 +1,16 @@
 import Script from 'next/script'
-import { Fraunces } from 'next/font/google'
+import localFont from 'next/font/local'
 import CookieConsent from '@/components/CookieConsent'
 
-const fraunces = Fraunces({
-  subsets: ['latin'],
-  weight: ['500', '600'],
-  style: ['normal', 'italic'],
+// Self-hosted (OFL-licensed, from @fontsource/fraunces): no request to
+// Google Fonts, so visitors' IP addresses are not sent to Google for fonts.
+const fraunces = localFont({
+  src: [
+    { path: '../app/fonts/fraunces-latin-500-normal.woff2', weight: '500', style: 'normal' },
+    { path: '../app/fonts/fraunces-latin-600-normal.woff2', weight: '600', style: 'normal' },
+    { path: '../app/fonts/fraunces-latin-500-italic.woff2', weight: '500', style: 'italic' },
+    { path: '../app/fonts/fraunces-latin-600-italic.woff2', weight: '600', style: 'italic' },
+  ],
   variable: '--font-genty',
   display: 'swap',
 })
