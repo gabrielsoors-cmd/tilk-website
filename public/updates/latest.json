@@ -1,0 +1,15 @@
+{
+  "version": "0.1.1",
+  "notes": "Förbättrad inklistring av dikterad text och förklaring om nyckelringen.",
+  "pub_date": "2026-12-06T14:54:20Z",
+  "platforms": {
+    "darwin-aarch64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTc3ZFTkFnWTIxODN5dzh6Wi9rTDkzUVVReHJwclYwSTc1OEZmbDdpTW1NL1RZclhsSFZ0NFV1aUlCTGJ6TGgrV2Z4Y2VNWnFNYjJHNUkvaWFkVHBtODJxNVBXMTljL1FVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTY3MzE1CWZpbGU6VGlsay5hcHAudGFyLmd6CXZlcnNpb246MC4xLjEKakdPdUJwc2pyY2VoZ25OTDJiblUvcUhSSnl4SHIyK2JYZ0luSWFPNXZWdEdnZ2NER1ZPYTlzL0pvTUQzT2RYdGhjTXZkMWljT0FaWVdFbmpBc1RiQUE9PQo=",
+      "url": "https://github.com/gabrielsoors-cmd/tilk-website/releases/download/desktop-v0.1.1/Tilk.app.tar.gz"
+    },
+    "darwin-x86_64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTc3ZFTkFnWTIxODN5dzh6Wi9rTDkzUVVReHJwclYwSTc1OEZmbDdpTW1NL1RZclhsSFZ0NFV1aUlCTGJ6TGgrV2Z4Y2VNWnFNYjJHNUkvaWFkVHBtODJxNVBXMTljL1FVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTY3MzE1CWZpbGU6VGlsay5hcHAudGFyLmd6CXZlcnNpb246MC4xLjEKakdPdUJwc2pyY2VoZ25OTDJiblUvcUhSSnl4SHIyK2JYZ0luSWFPNXZWdEdnZ2NER1ZPYTlzL0pvTUQzT2RYdGhjTXZkMWljT0FaWVdFbmpBc1RiQUE9PQo=",
+      "url": "https://github.com/gabrielsoors-cmd/tilk-website/releases/download/desktop-v0.1.1/Tilk.app.tar.gz"
+    }
+  }
+}
