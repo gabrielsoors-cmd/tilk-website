@@ -2,13 +2,15 @@ import type { MetadataRoute } from 'next'
 import { SITE_URL } from '@/lib/seo'
 import { getAllPostsMeta } from '@/lib/blog'
 
-const paths = ['', 'pricing', 'compare', 'enterprise', 'contact', 'privacy', 'terms']
+const paths = ['', 'pricing', 'enterprise', 'contact', 'privacy', 'terms']
 
 function priorityFor(path: string): number {
   if (path === '') return 1
   if (path === 'pricing') return 0.8
   return 0.6
 }
+
+export const dynamic = 'force-static'
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const now = new Date()

@@ -2,78 +2,70 @@
 
 import Link from 'next/link'
 import Image from 'next/image'
-import { motion } from 'framer-motion'
+import { APP_STORE_URL } from '@/lib/plans'
 
 interface FooterProps {
   lang: 'sv' | 'en'
 }
 
+const T = {
+  sv: {
+    tagline: 'Say it.',
+    description: 'Mötesanteckningar på svenska för iPhone och Apple Watch.',
+    product: 'Produkt',
+    company: 'Företag',
+    legal: 'Juridiskt',
+    links: { features: 'Funktioner', pricing: 'Priser', enterprise: 'Enterprise', blog: 'Blogg', contact: 'Kontakt', privacy: 'Integritetspolicy', terms: 'Användarvillkor' },
+    general: 'Allmänt',
+    enterprise: 'Företag',
+    appStoreAlt: 'Ladda ned på App Store',
+    builtIn: 'Byggd i Sverige.',
+    rights: 'Alla rättigheter förbehållna.',
+    cookies: 'Cookie-inställningar',
+  },
+  en: {
+    tagline: 'Say it.',
+    description: 'Meeting notes in Swedish for iPhone and Apple Watch.',
+    product: 'Product',
+    company: 'Company',
+    legal: 'Legal',
+    links: { features: 'Features', pricing: 'Pricing', enterprise: 'Enterprise', blog: 'Blog', contact: 'Contact', privacy: 'Privacy Policy', terms: 'Terms of Service' },
+    general: 'General',
+    enterprise: 'Enterprise',
+    appStoreAlt: 'Download on the App Store',
+    builtIn: 'Built in Sweden.',
+    rights: 'All rights reserved.',
+    cookies: 'Cookie settings',
+  },
+}
+
 export default function Footer({ lang }: FooterProps) {
-  const content = {
-    sv: {
-      tagline: 'Say it.',
-      description: 'AI-driven mötesinspelning för iPhone och Apple Watch.',
-      product: 'Produkt',
-      company: 'Företag',
-      legal: 'Juridiskt',
-      links: { pricing: 'Priser', enterprise: 'Enterprise', compare: 'Jämför', blog: 'Blogg', contact: 'Kontakt', privacy: 'Integritetspolicy', terms: 'Användarvillkor' },
-      contact: { general: 'Allmänt', enterprise: 'Företag' },
-      appStoreAlt: 'Ladda ned på App Store',
-      builtIn: 'Byggd i Sverige.',
-      rights: 'Alla rättigheter förbehållna.',
-    },
-    en: {
-      tagline: 'Say it.',
-      description: 'AI-powered meeting recording for iPhone and Apple Watch.',
-      product: 'Product',
-      company: 'Company',
-      legal: 'Legal',
-      links: { pricing: 'Pricing', enterprise: 'Enterprise', compare: 'Compare', blog: 'Blog', contact: 'Contact', privacy: 'Privacy Policy', terms: 'Terms of Service' },
-      contact: { general: 'General', enterprise: 'Enterprise' },
-      appStoreAlt: 'Download on the App Store',
-      builtIn: 'Built in Sweden.',
-      rights: 'All rights reserved.',
-    },
-  }
-
-  const t = content[lang]
-  const basePath = lang === 'en' ? '/en' : ''
-
+  const t = T[lang]
+  const base = lang === 'en' ? '/en' : ''
+  const link = 'text-sm text-white/70 transition hover:text-white'
   return (
-    <footer className="bg-white border-t border-gray-200 py-12 px-4 sm:py-16 sm:px-6">
-      <div className="max-w-7xl mx-auto">
-        <motion.div
-          initial={{ opacity: 0, y: 16 }}
-          whileInView={{ opacity: 1, y: 0 }}
-          viewport={{ once: true, amount: 0.2 }}
-          transition={{ duration: 0.5, ease: 'easeOut' }}
-          className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-5 gap-10 sm:gap-10 md:gap-12 mb-10 sm:mb-12"
-        >
-          <div className="sm:col-span-2 md:col-span-2">
-            <Image src="/images/tilk-icon.svg" alt="Tilk" width={40} height={40} className="mb-3 sm:mb-4" />
-            <p className="font-genty text-primary italic text-base sm:text-lg mb-2 sm:mb-3">{t.tagline}</p>
-            <p className="text-sm sm:text-base text-gray-500 max-w-xs mb-5 sm:mb-6">{t.description}</p>
-            <a
-              href="https://apps.apple.com/se/app/tilk/id6759267312"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="inline-block mb-6 sm:mb-7"
-            >
+    <footer className="bg-dark px-4 py-14 text-white sm:px-6 sm:py-16">
+      <div className="mx-auto max-w-6xl">
+        <div className="grid gap-10 sm:grid-cols-2 md:grid-cols-5 md:gap-12">
+          <div className="sm:col-span-2">
+            <Image src="/images/tilk-icon.svg" alt="Tilk" width={40} height={40} className="mb-3 h-10 w-10 brightness-0 invert" />
+            <p className="mb-2 font-genty text-lg italic text-primary">{t.tagline}</p>
+            <p className="mb-6 max-w-xs text-sm text-white/70">{t.description}</p>
+            <a href={APP_STORE_URL} target="_blank" rel="noopener noreferrer" className="mb-7 inline-block">
               <img
                 src="https://developer.apple.com/assets/elements/badges/download-on-the-app-store.svg"
                 alt={t.appStoreAlt}
                 width={108}
                 height={36}
-                className="h-9 sm:h-10 w-auto hover:opacity-80 transition"
+                className="h-10 w-auto transition hover:opacity-80"
               />
             </a>
-
             <div className="flex items-center gap-4">
               <a
                 href="https://instagram.com/tilk.app"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="text-gray-400 hover:text-primary transition"
+                className="text-white/60 hover:text-white transition"
                 aria-label="Instagram"
               >
                 <svg className="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
@@ -84,7 +76,7 @@ export default function Footer({ lang }: FooterProps) {
                 href="https://facebook.com/Tilk"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="text-gray-400 hover:text-primary transition"
+                className="text-white/60 hover:text-white transition"
                 aria-label="Facebook"
               >
                 <svg className="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
@@ -95,7 +87,7 @@ export default function Footer({ lang }: FooterProps) {
                 href="https://threads.net/@tilk.app"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="text-gray-400 hover:text-primary transition"
+                className="text-white/60 hover:text-white transition"
                 aria-label="Threads"
               >
                 <svg className="w-5 h-5" fill="currentColor" viewBox="0 0 192 192">
@@ -106,50 +98,45 @@ export default function Footer({ lang }: FooterProps) {
           </div>
 
           <div>
-            <h3 className="font-semibold text-gray-900 mb-3 sm:mb-4 text-sm sm:text-base">{t.product}</h3>
-            <ul className="space-y-2.5 sm:space-y-3">
-              <li><Link href={`${basePath}/pricing`} className="text-sm sm:text-base text-gray-500 hover:text-primary transition">{t.links.pricing}</Link></li>
-              <li><Link href={`${basePath}/enterprise`} className="text-sm sm:text-base text-gray-500 hover:text-primary transition">{t.links.enterprise}</Link></li>
-              <li><Link href={`${basePath}/compare`} className="text-sm sm:text-base text-gray-500 hover:text-primary transition">{t.links.compare}</Link></li>
-              {lang === 'sv' && (
-                <li><Link href="/blog" className="text-sm sm:text-base text-gray-500 hover:text-primary transition">{t.links.blog}</Link></li>
-              )}
+            <h3 className="mb-4 text-sm font-semibold">{t.product}</h3>
+            <ul className="space-y-3">
+              <li><Link href={`${base}/#funktioner`} className={link}>{t.links.features}</Link></li>
+              <li><Link href={`${base}/pricing`} className={link}>{t.links.pricing}</Link></li>
+              <li><Link href={`${base}/enterprise`} className={link}>{t.links.enterprise}</Link></li>
+              {lang === 'sv' && <li><Link href="/blog" className={link}>{t.links.blog}</Link></li>}
             </ul>
           </div>
 
           <div>
-            <h3 className="font-semibold text-gray-900 mb-3 sm:mb-4 text-sm sm:text-base">{t.company}</h3>
-            <ul className="space-y-3.5 sm:space-y-4">
-              <li><Link href={`${basePath}/contact`} className="text-sm sm:text-base text-gray-500 hover:text-primary transition">{t.links.contact}</Link></li>
+            <h3 className="mb-4 text-sm font-semibold">{t.company}</h3>
+            <ul className="space-y-4">
+              <li><Link href={`${base}/contact`} className={link}>{t.links.contact}</Link></li>
               <li>
-                <span className="block text-xs text-gray-500 mb-0.5">{t.contact.general}</span>
-                <a href="mailto:contact@tilk.app" className="text-sm sm:text-base text-gray-500 hover:text-primary transition">contact@tilk.app</a>
+                <span className="mb-0.5 block text-xs text-white/50">{t.general}</span>
+                <a href="mailto:contact@tilk.app" className={link}>contact@tilk.app</a>
               </li>
               <li>
-                <span className="block text-xs text-gray-500 mb-0.5">{t.contact.enterprise}</span>
-                <a href="mailto:enterprise@tilk.app" className="text-sm sm:text-base text-gray-500 hover:text-primary transition">enterprise@tilk.app</a>
+                <span className="mb-0.5 block text-xs text-white/50">{t.enterprise}</span>
+                <a href="mailto:enterprise@tilk.app" className={link}>enterprise@tilk.app</a>
               </li>
             </ul>
           </div>
 
           <div>
-            <h3 className="font-semibold text-gray-900 mb-3 sm:mb-4 text-sm sm:text-base">{t.legal}</h3>
-            <ul className="space-y-2.5 sm:space-y-3">
-              <li><Link href={`${basePath}/privacy`} className="text-sm sm:text-base text-gray-500 hover:text-primary transition">{t.links.privacy}</Link></li>
-              <li><Link href={`${basePath}/terms`} className="text-sm sm:text-base text-gray-500 hover:text-primary transition">{t.links.terms}</Link></li>
+            <h3 className="mb-4 text-sm font-semibold">{t.legal}</h3>
+            <ul className="space-y-3">
+              <li><Link href={`${base}/privacy`} className={link}>{t.links.privacy}</Link></li>
+              <li><Link href={`${base}/terms`} className={link}>{t.links.terms}</Link></li>
             </ul>
           </div>
-        </motion.div>
+        </div>
 
-        <div className="border-t border-gray-200 pt-6 sm:pt-8 flex flex-col sm:flex-row justify-between items-center gap-3 sm:gap-2 text-center sm:text-left">
-          <p className="text-xs sm:text-sm text-gray-500 order-1">© 2026 Powered by Soors Ventures AB. {t.rights}</p>
-          <button
-            onClick={() => window.dispatchEvent(new Event('open-cookie-settings'))}
-            className="text-xs sm:text-sm text-gray-500 hover:text-primary underline transition order-3 sm:order-2"
-          >
-            {lang === 'sv' ? 'Cookie-inställningar' : 'Cookie settings'}
+        <div className="mt-12 flex flex-col items-center justify-between gap-3 border-t border-white/10 pt-7 text-center text-xs text-white/60 sm:flex-row sm:text-left">
+          <p>© 2026 Powered by Soors Ventures AB. {t.rights}</p>
+          <button onClick={() => window.dispatchEvent(new Event('open-cookie-settings'))} className="underline transition hover:text-white">
+            {t.cookies}
           </button>
-          <p className="text-xs sm:text-sm text-gray-500 order-2 sm:order-3">{t.builtIn}</p>
+          <p>{t.builtIn}</p>
         </div>
       </div>
     </footer>

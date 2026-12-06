@@ -3,7 +3,25 @@
 @tailwind utilities;
 
 @layer base {
-  body {
-    @apply bg-background text-gray-900;
+  html { scroll-behavior: smooth; }
+  body { @apply bg-background text-ink; }
+  ::selection { background: rgba(120, 103, 180, 0.28); }
+  /* Links in running text on the beige background need the darker purple for contrast. */
+  .prose a { color: #5A4A96; }
+}
+
+@layer utilities {
+  .text-balance { text-wrap: balance; }
+  .no-scrollbar::-webkit-scrollbar { display: none; }
+  .no-scrollbar { scrollbar-width: none; }
+}
+
+/* Respect users who ask for less motion: stop all decorative CSS animation. */
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
   }
 }
