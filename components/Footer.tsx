@@ -15,7 +15,7 @@ const T = {
     product: 'Produkt',
     company: 'Företag',
     legal: 'Juridiskt',
-    links: { features: 'Funktioner', download: 'Tilk för Mac', mcp: 'Tilk och Claude', pricing: 'Priser', enterprise: 'Enterprise', blog: 'Blogg', contact: 'Kontakt', privacy: 'Integritetspolicy', terms: 'Användarvillkor', security: 'Säkerhet', productInfo: 'Produktinformation' },
+    links: { features: 'Funktioner', download: 'Tilk för Mac', mcp: 'Tilk och Claude', pricing: 'Priser', enterprise: 'Enterprise', blog: 'Blogg', contact: 'Kontakt', privacy: 'Integritetspolicy', terms: 'Användarvillkor', security: 'Säkerhet', productInfo: 'Produktinformation', cookies: 'Cookiepolicy', participants: 'Information för mötesdeltagare' },
     general: 'Allmänt',
     enterprise: 'Företag',
     appStoreAlt: 'Ladda ned på App Store',
@@ -29,7 +29,7 @@ const T = {
     product: 'Product',
     company: 'Company',
     legal: 'Legal',
-    links: { features: 'Features', download: 'Tilk for Mac', mcp: 'Tilk and Claude', pricing: 'Pricing', enterprise: 'Enterprise', blog: 'Blog', contact: 'Contact', privacy: 'Privacy Policy', terms: 'Terms of Service', security: 'Security', productInfo: 'Product information' },
+    links: { features: 'Features', download: 'Tilk for Mac', mcp: 'Tilk and Claude', pricing: 'Pricing', enterprise: 'Enterprise', blog: 'Blog', contact: 'Contact', privacy: 'Privacy Policy', terms: 'Terms of Service', security: 'Security', productInfo: 'Product information', cookies: 'Cookie policy', participants: 'Information for meeting participants' },
     general: 'General',
     enterprise: 'Enterprise',
     appStoreAlt: 'Download on the App Store',
@@ -131,6 +131,8 @@ export default function Footer({ lang }: FooterProps) {
               <li><Link href={`${base}/terms`} className={link}>{t.links.terms}</Link></li>
               <li><Link href={`${base}/security`} className={link}>{t.links.security}</Link></li>
               <li><Link href={`${base}/produktinformation`} className={link}>{t.links.productInfo}</Link></li>
+              <li><Link href={`${base}/cookies`} className={link}>{t.links.cookies}</Link></li>
+              <li><Link href={`${base}/participants`} className={link}>{t.links.participants}</Link></li>
             </ul>
           </div>
         </div>
