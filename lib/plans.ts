@@ -6,3 +6,7 @@ export const PRICES = {
   pro: '149 kr',
   enterpriseFrom: '499 kr',
 }
+
+// Mac-appen: installationsfilen ligger som GitHub Release-fil (Cloudflare Pages har 25 MB-gräns per fil).
+// Varje release laddas upp med det FASTA filnamnet Tilk-Mac.dmg, så att den här länken alltid pekar på senaste versionen.
+export const MAC_DOWNLOAD_URL = 'https://github.com/gabrielsoors-cmd/tilk-website/releases/latest/download/Tilk-Mac.dmg'
