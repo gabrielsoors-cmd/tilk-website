@@ -1,4 +1,5 @@
-import { Mic, Watch, FileText, LayoutTemplate, PenLine, ScanLine, type LucideIcon } from 'lucide-react'
+import Link from 'next/link'
+import { Mic, Watch, FileText, LayoutTemplate, PenLine, ScanLine, Laptop, MonitorSmartphone, Sparkles, type LucideIcon } from 'lucide-react'
 import Reveal from '@/components/motion/Reveal'
 import Spotlight from '@/components/motion/Spotlight'
 import { content, Lang } from '@/lib/home-content'
@@ -10,6 +11,9 @@ const ICONS: Record<string, LucideIcon> = {
   templates: LayoutTemplate,
   notes: PenLine,
   agenda: ScanLine,
+  mac: Laptop,
+  computer: MonitorSmartphone,
+  mcp: Sparkles,
 }
 
 function Visual({ k }: { k: string }) {
@@ -94,6 +98,11 @@ export default function Bento({ lang }: { lang: Lang }) {
                   </div>
                   <h3 className="mt-5 font-genty text-2xl font-medium text-ink">{it.t}</h3>
                   <p className="mt-2 text-base text-ink/70">{it.d}</p>
+                  {'href' in it && it.href && (
+                    <Link href={it.href} className="mt-3 inline-block text-sm font-semibold text-primary-dark underline underline-offset-4">
+                      {lang === 'en' ? 'Read more' : 'Läs mer'}
+                    </Link>
+                  )}
                 </Spotlight>
               </Reveal>
             )
