@@ -15,7 +15,7 @@ const T = {
     product: 'Produkt',
     company: 'Företag',
     legal: 'Juridiskt',
-    links: { features: 'Funktioner', download: 'Tilk för Mac', pricing: 'Priser', enterprise: 'Enterprise', blog: 'Blogg', contact: 'Kontakt', privacy: 'Integritetspolicy', terms: 'Användarvillkor' },
+    links: { features: 'Funktioner', download: 'Tilk för Mac', pricing: 'Priser', enterprise: 'Enterprise', blog: 'Blogg', contact: 'Kontakt', privacy: 'Integritetspolicy', terms: 'Användarvillkor', security: 'Säkerhet', productInfo: 'Produktinformation' },
     general: 'Allmänt',
     enterprise: 'Företag',
     appStoreAlt: 'Ladda ned på App Store',
@@ -29,7 +29,7 @@ const T = {
     product: 'Product',
     company: 'Company',
     legal: 'Legal',
-    links: { features: 'Features', download: 'Tilk for Mac', pricing: 'Pricing', enterprise: 'Enterprise', blog: 'Blog', contact: 'Contact', privacy: 'Privacy Policy', terms: 'Terms of Service' },
+    links: { features: 'Features', download: 'Tilk for Mac', pricing: 'Pricing', enterprise: 'Enterprise', blog: 'Blog', contact: 'Contact', privacy: 'Privacy Policy', terms: 'Terms of Service', security: 'Security', productInfo: 'Product information' },
     general: 'General',
     enterprise: 'Enterprise',
     appStoreAlt: 'Download on the App Store',
@@ -128,6 +128,8 @@ export default function Footer({ lang }: FooterProps) {
             <ul className="space-y-3">
               <li><Link href={`${base}/privacy`} className={link}>{t.links.privacy}</Link></li>
               <li><Link href={`${base}/terms`} className={link}>{t.links.terms}</Link></li>
+              <li><Link href={`${base}/security`} className={link}>{t.links.security}</Link></li>
+              <li><Link href={`${base}/produktinformation`} className={link}>{t.links.productInfo}</Link></li>
             </ul>
           </div>
         </div>
