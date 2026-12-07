@@ -79,7 +79,7 @@ const sv = {
         items: [
           { t: 'Tal till text och sammanfattning i Sverige', d: 'Utförs hos en svensk leverantör.' },
           { t: 'Vår databas ligger i EU', d: 'Där finns bara ditt konto, din plan och din användning.' },
-          { t: 'Dina möten stannar på din enhet', d: 'Inspelningar och anteckningar sparas bara hos dig. Vi har ingen kopia, så vi kan inte läsa dem i efterhand.' },
+          { t: 'Dina möten stannar på din enhet', d: 'Inspelningar och anteckningar du gör själv sparas bara hos dig. Vi har ingen kopia, så vi kan inte läsa dem i efterhand.' },
         ],
         link: 'Läs integritetspolicyn',
       }
@@ -88,7 +88,7 @@ const sv = {
         title: 'Dina möten stannar hos dig',
         sub: 'Tilk är byggd för svenska företag och föreningar. Så här hanterar vi det som är viktigast.',
         items: [
-          { t: 'Dina möten stannar på din enhet', d: 'Inspelningar och anteckningar sparas bara hos dig. Vi har ingen kopia, så vi kan inte läsa dem i efterhand.' },
+          { t: 'Dina möten stannar på din enhet', d: 'Inspelningar och anteckningar du gör själv sparas bara hos dig. Vi har ingen kopia, så vi kan inte läsa dem i efterhand.' },
           { t: 'Vår databas ligger i EU', d: 'Där finns bara ditt konto, din plan och din användning.' },
           { t: 'Svensk leverantör för tal till text', d: 'Ljud omvandlas till text hos en svensk leverantör.' },
         ],
@@ -112,7 +112,7 @@ const sv = {
     title: 'Vanliga frågor',
     items: [
       { q: 'Behöver jag skapa ett konto?', a: 'Nej, du laddar ned appen och börjar spela in. Ingen e-post eller registrering krävs för att prova.' },
-      { q: 'Var sparas mina möten?', a: 'Dina inspelningar och anteckningar sparas på din egen enhet. På våra servrar ligger konto, abonnemang och användning. Läs mer i integritetspolicyn.' },
+      { q: 'Var sparas mina möten?', a: 'Dina inspelningar och anteckningar sparas på din egen enhet. På våra servrar ligger konto, abonnemang och användning. Undantaget är digitala möten som en mötesbot spelat in åt dig (Enterprise). Läs mer i integritetspolicyn.' },
       { q: 'Fungerar Tilk på svenska?', a: 'Ja. Tilk är byggt för svenska möten med svenskt gränssnitt, svenska mallar och priser i kronor. Hur bra utskriften blir beror på ljudet, så testa med ett möte ni redan har anteckningar från.' },
       { q: 'Finns det för Android och Windows?', a: 'Inte i dag. Tilk finns för iPhone, Apple Watch och Mac. Windows är på väg, Android har vi inte planerat än.' },
       { q: 'Kan jag använda Tilk med Claude?', a: 'Ja, på Mac. Tillägget för Claude Desktop låter Claude söka i och läsa dina möten, men kan inte ändra eller radera något. Funktionen är avstängd tills du installerar den själv.', link: { href: '/mcp', label: 'Läs mer om Claude och Tilk' } },
@@ -208,7 +208,7 @@ const en: Content = {
         items: [
           { t: 'Speech-to-text and summaries in Sweden', d: 'Done by a Swedish provider.' },
           { t: 'Our database is in the EU', d: 'It holds only your account, your plan and your usage.' },
-          { t: 'Your meetings stay on your device', d: 'Recordings and notes are saved only with you. We keep no copy, so we cannot read them afterwards.' },
+          { t: 'Your meetings stay on your device', d: 'Recordings and notes you make yourself are saved only with you. We keep no copy, so we cannot read them afterwards.' },
         ],
         link: 'Read the privacy policy',
       }
@@ -217,7 +217,7 @@ const en: Content = {
         title: 'Your meetings stay with you',
         sub: 'Tilk is built for Swedish companies and associations. Here is how we handle what matters most.',
         items: [
-          { t: 'Your meetings stay on your device', d: 'Recordings and notes are saved only with you. We keep no copy, so we cannot read them afterwards.' },
+          { t: 'Your meetings stay on your device', d: 'Recordings and notes you make yourself are saved only with you. We keep no copy, so we cannot read them afterwards.' },
           { t: 'Our database is in the EU', d: 'It holds only your account, your plan and your usage.' },
           { t: 'Swedish provider for speech-to-text', d: 'Audio is turned into text by a Swedish provider.' },
         ],
@@ -241,7 +241,7 @@ const en: Content = {
     title: 'Frequently asked questions',
     items: [
       { q: 'Do I need to create an account?', a: 'No, download the app and start recording. No email or sign-up is needed to try it.' },
-      { q: 'Where are my meetings stored?', a: 'Your recordings and notes are saved on your own device. Our servers hold account, subscription and usage. Read more in the privacy policy.' },
+      { q: 'Where are my meetings stored?', a: 'Your recordings and notes are saved on your own device. Our servers hold account, subscription and usage. The exception is digital meetings recorded for you by a meeting bot (Enterprise). Read more in the privacy policy.' },
       { q: 'Does Tilk work in Swedish?', a: 'Yes. Tilk is built for Swedish meetings with a Swedish interface, Swedish templates and prices in kronor. How good the transcript is depends on the audio, so test with a meeting you already have notes from.' },
       { q: 'Is there an Android or Windows app?', a: 'Not today. Tilk is available for iPhone, Apple Watch and Mac. Windows is on its way, and Android is not planned yet.' },
       { q: 'Can I use Tilk with Claude?', a: 'Yes, on Mac. The extension for Claude Desktop lets Claude search and read your meetings, but it cannot change or delete anything. It stays off until you install it yourself.', link: { href: '/en/mcp', label: 'Read more about Claude and Tilk' } },

@@ -38,19 +38,7 @@ export default function SiteShell({
             });
           `}
         </Script>
-        {/* Google Analytics */}
-        <Script
-          src="https://www.googletagmanager.com/gtag/js?id=G-E9TS1S6Q1E"
-          strategy="afterInteractive"
-        />
-        <Script id="google-analytics" strategy="afterInteractive">
-          {`
-            window.dataLayer = window.dataLayer || [];
-            function gtag(){dataLayer.push(arguments);}
-            gtag('js', new Date());
-            gtag('config', 'G-E9TS1S6Q1E');
-          `}
-        </Script>
+        {/* Google Analytics is NOT loaded here: CookieConsent loads it only after the visitor accepts analytics. */}
       </head>
       <body className="bg-background antialiased">
         {children}

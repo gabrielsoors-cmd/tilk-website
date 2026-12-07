@@ -2,13 +2,26 @@ import Navbar from '@/components/Navbar'
 import Footer from '@/components/Footer'
 import type { LegalDoc as Doc, Block } from '@/lib/legal-content'
 
+const LINK_RE = /(https?:\/\/[^\s]+[^\s.,;)]|[\w.+-]+@[\w-]+\.[\w.-]*\w|tilk\.app\/[\w\-\/.]*\w)/g
+
+/** Turns URLs, e-mail addresses and tilk.app paths in plain text into links. */
+function rich(text: string): React.ReactNode[] {
+  return text.split(LINK_RE).map((part, i) => {
+    if (i % 2 === 0) return part
+    const href = part.startsWith('http') ? part : part.includes('@') ? `mailto:${part}` : `https://www.${part}`
+    return (
+      <a key={i} href={href} className="font-medium text-primary-dark underline underline-offset-2 break-words">{part}</a>
+    )
+  })
+}
+
 function renderBlock(b: Block, i: number) {
-  if ('p' in b) return <p key={i} className="mb-4 leading-relaxed text-gray-600">{b.p}</p>
+  if ('p' in b) return <p key={i} className="mb-4 leading-relaxed text-gray-600">{rich(b.p)}</p>
   if ('h3' in b) return <h3 key={i} className="mb-3 mt-8 text-xl font-bold text-gray-900 sm:text-2xl">{b.h3}</h3>
   if ('ul' in b)
     return (
       <ul key={i} className="mb-4 ml-4 list-disc space-y-2 pl-4 text-gray-600">
-        {b.ul.map((x, j) => (<li key={j}>{x}</li>))}
+        {b.ul.map((x, j) => (<li key={j}>{rich(x)}</li>))}
       </ul>
     )
   return (
@@ -19,7 +32,7 @@ function renderBlock(b: Block, i: number) {
         </thead>
         <tbody>
           {b.table.rows.map((r, j) => (
-            <tr key={j}>{r.map((c, k) => (<td key={k} className="border-b border-gray-100 px-3 py-2 align-top">{c}</td>))}</tr>
+            <tr key={j}>{r.map((c, k) => (<td key={k} className="border-b border-gray-100 px-3 py-2 align-top">{rich(c)}</td>))}</tr>
           ))}
         </tbody>
       </table>
