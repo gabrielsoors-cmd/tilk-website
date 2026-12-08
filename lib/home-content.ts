@@ -78,7 +78,7 @@ const sv = {
         sub: 'Tilk är byggd för svenska företag och föreningar, och er data ska stanna där ni förväntar er.',
         items: [
           { t: 'Tal till text och sammanfattning i Sverige', d: 'Utförs hos en svensk leverantör.' },
-          { t: 'Vår databas ligger i EU', d: 'Där finns bara ditt konto, din plan och din användning.' },
+          { t: 'Vår databas ligger i EU', d: 'Där finns ditt konto, din plan och din användning, och för företag som använder mötesbot de digitala mötena.' },
           { t: 'Dina möten stannar på din enhet', d: 'Inspelningar och anteckningar du gör själv sparas bara hos dig. Vi har ingen kopia, så vi kan inte läsa dem i efterhand.' },
         ],
         link: 'Läs integritetspolicyn',
@@ -89,7 +89,7 @@ const sv = {
         sub: 'Tilk är byggd för svenska företag och föreningar. Så här hanterar vi det som är viktigast.',
         items: [
           { t: 'Dina möten stannar på din enhet', d: 'Inspelningar och anteckningar du gör själv sparas bara hos dig. Vi har ingen kopia, så vi kan inte läsa dem i efterhand.' },
-          { t: 'Vår databas ligger i EU', d: 'Där finns bara ditt konto, din plan och din användning.' },
+          { t: 'Vår databas ligger i EU', d: 'Där finns ditt konto, din plan och din användning, och för företag som använder mötesbot de digitala mötena.' },
           { t: 'Svensk leverantör för tal till text', d: 'Ljud omvandlas till text hos en svensk leverantör.' },
         ],
         link: 'Läs integritetspolicyn',
@@ -207,7 +207,7 @@ const en: Content = {
         sub: 'Tilk is built for Swedish companies and associations, and your data should stay where you expect it.',
         items: [
           { t: 'Speech-to-text and summaries in Sweden', d: 'Done by a Swedish provider.' },
-          { t: 'Our database is in the EU', d: 'It holds only your account, your plan and your usage.' },
+          { t: 'Our database is in the EU', d: 'It holds your account, your plan and your usage, and for companies using the meeting bot, the digital meetings.' },
           { t: 'Your meetings stay on your device', d: 'Recordings and notes you make yourself are saved only with you. We keep no copy, so we cannot read them afterwards.' },
         ],
         link: 'Read the privacy policy',
@@ -218,7 +218,7 @@ const en: Content = {
         sub: 'Tilk is built for Swedish companies and associations. Here is how we handle what matters most.',
         items: [
           { t: 'Your meetings stay on your device', d: 'Recordings and notes you make yourself are saved only with you. We keep no copy, so we cannot read them afterwards.' },
-          { t: 'Our database is in the EU', d: 'It holds only your account, your plan and your usage.' },
+          { t: 'Our database is in the EU', d: 'It holds your account, your plan and your usage, and for companies using the meeting bot, the digital meetings.' },
           { t: 'Swedish provider for speech-to-text', d: 'Audio is turned into text by a Swedish provider.' },
         ],
         link: 'Read the privacy policy',

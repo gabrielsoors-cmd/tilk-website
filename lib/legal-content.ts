@@ -98,7 +98,7 @@ export const PRIVACY_SV: LegalDoc = {
         { h3: 'Sammanfattning och AI-chatt' },
         { p: 'Den text du ber appen sammanfatta, eller frågar om, skickas via vår server till en AI-leverantör i Sverige som behandlar den för vår räkning och returnerar svaret. Vi sparar inte texten efter att svaret har skickats. Innehållet används inte för att träna modeller. Du chattar med en AI, inte med en människa.' },
         { h3: 'Digitala möten' },
-        { p: 'Om du låter Tilk delta i ett digitalt möte (t.ex. Zoom, Teams eller Meet) går en mötesbot med. Ljud och text hanteras tillfälligt av en leverantör inom EU och raderas hos leverantören direkt efter att vi hämtat dem. Därefter ligger transkriptionen och sammanfattningen hos oss i databasen, till dig, tills du eller din organisation raderar mötet. Det är ett undantag från att allt ligger på din enhet. Du ansvarar för att informera övriga deltagare om att mötet spelas in och för att du har rätt att göra det.' },
+        { p: 'Om du låter Tilk delta i ett digitalt möte (t.ex. Zoom, Teams eller Meet) går en mötesbot med. Ljud och text hanteras tillfälligt av en leverantör som lagrar i en EU-region och raderas hos leverantören direkt efter att vi hämtat dem. Leverantörens huvudsakliga verksamhet finns i USA, och överföringen sker med EU-kommissionens standardavtalsklausuler. Därefter ligger transkriptionen och sammanfattningen hos oss i databasen, till dig, tills du eller din organisation raderar mötet. Det är ett undantag från att allt ligger på din enhet. Du ansvarar för att informera övriga deltagare om att mötet spelas in och för att du har rätt att göra det.' },
         { h3: 'Koppling till din dator' },
         { p: 'Om du kopplar en dator skickas dina möten från telefonen till datorn via en krypterad brevlåda på vår server. Innehållet krypteras på din telefon med nycklar som bara din telefon och din dator har, så vi kan inte läsa det. Brevlådan raderas automatiskt efter högst 30 dagar och när du tar bort kopplingen. På datorn lagras mötena krypterat.' },
         { p: 'Du bestämmer vilka möten som skickas till datorn och kan ta bort dem. Du kan koppla bort datorn och radera alla möten, all dikteringshistorik och allt minne på den.' },
@@ -115,8 +115,8 @@ export const PRIVACY_SV: LegalDoc = {
         {
           ul: [
             'leverantör av tal-till-text och AI-sammanfattning (Sverige),',
-            'leverantör av databas och användarhantering (molntjänst inom EU),',
-            'leverantör av digitala möten (mötesbot, inom EU),',
+            'leverantör av databas och användarhantering (molntjänst, databasen i EU-region; leverantören kan nås även från länder utanför EU, med standardavtalsklausuler),',
+            'leverantör av digitala möten (mötesbot, lagring i EU-region, huvudsaklig verksamhet i USA, med standardavtalsklausuler),',
             'leverantör av e-postutskick (endast för organisationskunder),',
             'leverantör av webbhotell, domänhantering och filhosting för vår webbplats och våra nedladdningar,',
             'leverantör av webbanalys (endast om du tillåter det i cookie-rutan).',
@@ -276,7 +276,7 @@ export const PRIVACY_EN: LegalDoc = {
         { h3: 'Summaries and AI chat' },
         { p: 'The text you ask the app to summarise, or ask about, is sent through our server to an AI provider in Sweden that processes it on our behalf and returns the answer. We do not store the text after the answer has been sent. The content is not used to train models. You are chatting with an AI, not a person.' },
         { h3: 'Digital meetings' },
-        { p: 'If you let Tilk join a digital meeting (for example Zoom, Teams or Meet), a meeting bot joins. Audio and text are handled temporarily by a provider within the EU and are deleted at the provider right after we have fetched them. After that, the transcript and summary are kept with us in the database, for you, until you or your organisation delete the meeting. This is an exception to everything being on your device. You are responsible for informing the other participants that the meeting is recorded and for having the right to do so.' },
+        { p: 'If you let Tilk join a digital meeting (for example Zoom, Teams or Meet), a meeting bot joins. Audio and text are handled temporarily by a provider that stores in an EU region and are deleted at the provider right after we have fetched them. The provider’s main operations are in the United States, and the transfer relies on the European Commission’s standard contractual clauses. After that, the transcript and summary are kept with us in the database, for you, until you or your organisation delete the meeting. This is an exception to everything being on your device. You are responsible for informing the other participants that the meeting is recorded and for having the right to do so.' },
         { h3: 'Pairing with your computer' },
         { p: 'If you pair a computer, your meetings are sent from the phone to the computer through an encrypted mailbox on our server. The content is encrypted on your phone with keys that only your phone and your computer have, so we cannot read it. The mailbox is deleted automatically after at most 30 days and when you remove the pairing. On the computer, meetings are stored encrypted.' },
         { p: 'You decide which meetings are sent to the computer and can remove them. You can disconnect the computer and delete all meetings, all dictation history and all memory on it.' },
@@ -293,8 +293,8 @@ export const PRIVACY_EN: LegalDoc = {
         {
           ul: [
             'provider of speech-to-text and AI summaries (Sweden),',
-            'provider of database and user management (cloud service within the EU),',
-            'provider of digital meetings (meeting bot, within the EU),',
+            'provider of database and user management (cloud service, database in an EU region; the provider can also be reached from countries outside the EU, under standard contractual clauses),',
+            'provider of digital meetings (meeting bot, storage in an EU region, main operations in the United States, under standard contractual clauses),',
             'provider of email delivery (only for organisation customers),',
             'provider of web hosting, domain management and file hosting for our website and downloads,',
             'provider of web analytics (only if you allow it in the cookie banner).',
