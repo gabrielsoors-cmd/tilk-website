@@ -39,6 +39,8 @@ module.exports = {
         spinSlow: { to: { transform: 'rotate(360deg)' } },
         scan: { '0%,100%': { top: '0%' }, '50%': { top: '100%' } },
         ring: { '0%': { transform: 'scale(1)', opacity: '0.5' }, '100%': { transform: 'scale(1.9)', opacity: '0' } },
+        key: { '0%,60%,100%': { transform: 'translateY(0)' }, '75%': { transform: 'translateY(3px)' } },
+        transfer: { '0%': { left: '2rem', opacity: '0' }, '15%': { opacity: '1' }, '85%': { opacity: '1' }, '100%': { left: 'calc(100% - 2.75rem)', opacity: '0' } },
         blob: {
           '0%,100%': { transform: 'translate(0,0) scale(1)' },
           '33%': { transform: 'translate(24px,-18px) scale(1.08)' },
@@ -54,6 +56,8 @@ module.exports = {
         spinSlow: 'spinSlow 8s linear infinite',
         ring: 'ring 2.2s ease-out infinite',
         scan: 'scan 2.4s ease-in-out infinite',
+        key: 'key 1.8s ease-in-out infinite',
+        transfer: 'transfer 2s ease-in-out infinite',
         blob: 'blob 16s ease-in-out infinite',
       },
     },

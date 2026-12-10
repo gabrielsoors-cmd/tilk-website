@@ -59,6 +59,31 @@ function Visual({ k }: { k: string }) {
           ))}
         </div>
       )
+    case 'mac':
+      return (
+        <div className="flex items-center gap-2" aria-hidden>
+          <span className="flex h-11 w-11 items-center justify-center rounded-xl border border-ink/15 bg-white text-sm font-semibold text-ink shadow-[0_3px_0_rgba(27,23,48,0.18)] animate-key">fn</span>
+          <span className="h-5 w-0.5 bg-primary animate-pulse" />
+          <span className="h-1.5 w-10 rounded-full bg-ink/10" />
+        </div>
+      )
+    case 'computer':
+      return (
+        <div className="relative flex h-12 w-28 items-center justify-between" aria-hidden>
+          <span className="h-10 w-6 rounded-md border-2 border-ink/70 bg-white" />
+          <span className="absolute left-8 right-8 top-1/2 h-px bg-primary/30" />
+          <span className="absolute left-8 top-1/2 h-2 w-2 -translate-y-1/2 rounded-full bg-primary animate-transfer" />
+          <span className="h-9 w-12 rounded-md border-2 border-ink/70 bg-white" />
+        </div>
+      )
+    case 'mcp':
+      return (
+        <div className="flex flex-col gap-1.5" aria-hidden>
+          {[88, 60, 76].map((w, i) => (
+            <span key={i} className={`h-1.5 rounded-full ${i === 1 ? 'bg-primary animate-pulse' : 'bg-ink/10'}`} style={{ width: `${w * 0.8}px` }} />
+          ))}
+        </div>
+      )
     default:
       return (
         <div className="relative h-12 w-20 overflow-hidden rounded-lg border border-primary/20 bg-white" aria-hidden>
