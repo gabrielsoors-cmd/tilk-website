@@ -15,7 +15,7 @@ export default function PdfShowcase({ lang }: { lang: Lang }) {
   const [color, setColor] = useState(COLORS[0])
 
   return (
-    <section className="overflow-hidden px-4 py-20 sm:px-6 sm:py-28">
+    <section className="overflow-hidden px-5 py-20 sm:px-6 sm:py-28">
       <div className="mx-auto grid max-w-6xl items-center gap-12 lg:grid-cols-2 lg:gap-20">
         <Reveal>
           <p className="text-sm font-semibold uppercase tracking-wider text-primary-dark">{t.eyebrow}</p>

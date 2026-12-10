@@ -123,7 +123,7 @@ export default function McpPage({ lang }: { lang: Lang }) {
     <>
       <Navbar />
       <main>
-        <section className="relative overflow-hidden px-4 pb-14 pt-28 text-center sm:px-6 sm:pb-20 sm:pt-36">
+        <section className="relative overflow-hidden px-5 pb-14 pt-28 text-center sm:px-6 sm:pb-20 sm:pt-36">
           <div aria-hidden className="absolute -right-24 -top-24 h-96 w-96 rounded-full bg-primary/20 blur-3xl animate-blob" />
           <div className="relative mx-auto max-w-3xl">
             <span className="mx-auto flex h-14 w-14 items-center justify-center rounded-2xl bg-primary text-white shadow-lg shadow-primary/30">
@@ -133,7 +133,7 @@ export default function McpPage({ lang }: { lang: Lang }) {
             <p className="mx-auto mt-5 max-w-2xl text-lg text-ink/70 sm:text-xl">{t.sub}</p>
             <div className="mt-9 flex justify-center">
               <CtaButton href={t.ctaHref} external={false}>
-                <Download size={20} aria-hidden />
+                <Download size={20} aria-hidden className="hidden sm:block" />
                 {t.cta}
               </CtaButton>
             </div>
@@ -144,9 +144,9 @@ export default function McpPage({ lang }: { lang: Lang }) {
           </div>
         </section>
 
-        <section className="px-4 pb-16 sm:px-6 sm:pb-24">
+        <section className="px-5 pb-20 sm:px-6 sm:pb-24">
           <h2 className="mx-auto mb-8 max-w-4xl text-center font-genty text-3xl font-medium text-ink">{t.askTitle}</h2>
-          <div className="mx-auto grid max-w-4xl gap-4 sm:grid-cols-2">
+          <div className="mx-auto grid max-w-4xl gap-5 sm:grid-cols-2">
             {t.asks.map((a, i) => (
               <Reveal key={a} delay={i * 0.08}>
                 <p className="h-full rounded-[20px] border border-ink/10 bg-white p-5 text-ink/80 shadow-card">“{a}”</p>
@@ -155,14 +155,14 @@ export default function McpPage({ lang }: { lang: Lang }) {
           </div>
         </section>
 
-        <section className="px-4 pb-16 sm:px-6 sm:pb-24">
+        <section className="px-5 pb-20 sm:px-6 sm:pb-24">
           <div className="mx-auto max-w-3xl">
             <h2 className="font-genty text-3xl font-medium text-ink">{t.whatTitle}</h2>
             {t.what.map((p) => (<p key={p} className="mt-4 text-lg text-ink/75">{p}</p>))}
           </div>
         </section>
 
-        <section className="px-4 pb-16 sm:px-6 sm:pb-24">
+        <section className="px-5 pb-20 sm:px-6 sm:pb-24">
           <div className="mx-auto max-w-5xl text-center">
             <h2 className="font-genty text-3xl font-medium text-ink">{t.toolsTitle}</h2>
             <p className="mx-auto mt-3 max-w-2xl text-ink/70">{t.toolsSub}</p>
@@ -182,7 +182,7 @@ export default function McpPage({ lang }: { lang: Lang }) {
           </div>
         </section>
 
-        <section className="px-4 pb-16 sm:px-6 sm:pb-24">
+        <section className="px-5 pb-20 sm:px-6 sm:pb-24">
           <h2 className="mx-auto mb-8 max-w-4xl text-center font-genty text-3xl font-medium text-ink">{t.stepsTitle}</h2>
           <ol className="mx-auto grid max-w-4xl gap-4 sm:grid-cols-3">
             {t.steps.map((s, i) => (
@@ -197,7 +197,7 @@ export default function McpPage({ lang }: { lang: Lang }) {
           </ol>
         </section>
 
-        <section className="px-4 pb-16 sm:px-6 sm:pb-24">
+        <section className="px-5 pb-20 sm:px-6 sm:pb-24">
           <div className="mx-auto max-w-4xl rounded-[28px] bg-primary-soft p-7 sm:p-10">
             <h2 className="flex items-center gap-3 font-genty text-3xl font-medium text-ink">
               <Lock size={26} aria-hidden className="text-primary-dark" /> {t.privTitle}
@@ -216,9 +216,9 @@ export default function McpPage({ lang }: { lang: Lang }) {
           </div>
         </section>
 
-        <section className="px-4 pb-16 sm:px-6 sm:pb-24">
+        <section className="px-5 pb-20 sm:px-6 sm:pb-24">
           <h2 className="mx-auto mb-8 max-w-4xl text-center font-genty text-3xl font-medium text-ink">{t.faqTitle}</h2>
-          <div className="mx-auto max-w-3xl space-y-4">
+          <div className="mx-auto max-w-3xl space-y-5">
             {t.faq.map((f) => (
               <div key={f.q} className="rounded-[20px] border border-ink/10 bg-white p-5 shadow-card">
                 <h3 className="font-semibold text-ink">{f.q}</h3>

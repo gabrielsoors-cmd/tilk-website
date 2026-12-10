@@ -16,7 +16,7 @@ export default function Faq({ lang }: { lang: Lang }) {
     mainEntity: t.items.map((it) => ({ '@type': 'Question', name: it.q, acceptedAnswer: { '@type': 'Answer', text: it.a } })),
   }
   return (
-    <section className="px-4 py-16 sm:px-6 sm:py-24">
+    <section className="px-5 py-20 sm:px-6 sm:py-24">
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqLd) }} />
       <div className="mx-auto max-w-3xl">
         <Reveal>

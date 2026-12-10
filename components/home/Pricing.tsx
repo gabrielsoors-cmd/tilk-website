@@ -9,7 +9,7 @@ export default function Pricing({ lang, compact = false }: { lang: Lang; compact
   const t = content[lang].pricing
   const base = lang === 'en' ? '/en' : ''
   return (
-    <section id="priser" className="scroll-mt-20 px-4 py-20 sm:px-6 sm:py-28">
+    <section id="priser" className="scroll-mt-20 px-5 py-20 sm:px-6 sm:py-28">
       <div className="mx-auto max-w-6xl">
         <Reveal className="text-center">
           <p className="text-sm font-semibold uppercase tracking-wider text-primary-dark">{t.eyebrow}</p>
@@ -31,7 +31,7 @@ export default function Pricing({ lang, compact = false }: { lang: Lang; compact
                   )}
                   <div className={`relative flex h-full flex-col rounded-[26px] p-7 ${popular ? 'm-[2px] bg-white' : 'border border-ink/10 bg-white'}`}>
                     {popular && (
-                      <span className="absolute -top-5 left-1/2 -translate-x-1/2 rounded-full bg-primary px-4 py-1 text-xs font-semibold text-white shadow-md">{t.popular}</span>
+                      <span className="absolute -top-5 left-1/2 -translate-x-1/2 rounded-full bg-primary px-5 py-1 text-xs font-semibold text-white shadow-md">{t.popular}</span>
                     )}
                     <div className="font-genty text-2xl font-medium text-ink">{p.name}</div>
                     <div className="mt-3 flex flex-wrap items-baseline gap-x-1">

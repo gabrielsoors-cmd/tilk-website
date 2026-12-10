@@ -17,7 +17,7 @@ export default function Hero({ lang }: { lang: Lang }) {
       : { initial: { opacity: 0, y: 18 }, animate: { opacity: 1, y: 0 }, transition: { duration: 0.6, delay, ease: [0.22, 1, 0.36, 1] as const } }
 
   return (
-    <section className="relative overflow-hidden px-4 pb-8 pt-24 sm:px-6 sm:pb-24 sm:pt-36">
+    <section className="relative overflow-hidden px-5 pb-8 pt-24 sm:px-6 sm:pb-24 sm:pt-36">
       <div aria-hidden className="absolute -right-24 -top-24 h-[420px] w-[420px] rounded-full bg-primary/20 blur-3xl animate-blob" />
       <div aria-hidden className="absolute -left-32 top-1/2 h-[360px] w-[360px] rounded-full bg-primary/10 blur-3xl animate-blob [animation-delay:-6s]" />
       <div

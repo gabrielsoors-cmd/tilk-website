@@ -12,7 +12,7 @@ export default function UseCases({ lang }: { lang: Lang }) {
   const tab = t.tabs[active]
 
   return (
-    <section className="px-4 py-20 sm:px-6 sm:py-28">
+    <section className="px-5 py-20 sm:px-6 sm:py-28">
       <div className="mx-auto max-w-5xl">
         <Reveal className="text-center">
           <p className="text-sm font-semibold uppercase tracking-wider text-primary-dark">{t.eyebrow}</p>
@@ -21,7 +21,7 @@ export default function UseCases({ lang }: { lang: Lang }) {
         </Reveal>
 
         <Reveal className="mt-10" delay={0.1}>
-          <div role="tablist" className="no-scrollbar -mx-4 flex gap-2 overflow-x-auto px-4 pb-2 sm:mx-0 sm:justify-center sm:px-0">
+          <div role="tablist" className="no-scrollbar -mx-4 flex gap-2 overflow-x-auto px-5 pb-2 sm:mx-0 sm:justify-center sm:px-0">
             {t.tabs.map((x, i) => (
               <button
                 key={x.id}
@@ -61,7 +61,7 @@ export default function UseCases({ lang }: { lang: Lang }) {
                       initial={{ opacity: 0, x: 16 }}
                       animate={{ opacity: 1, x: 0 }}
                       transition={{ delay: 0.1 + i * 0.1 }}
-                      className="flex items-center gap-3 rounded-2xl bg-cream px-4 py-3.5 font-medium text-ink"
+                      className="flex items-center gap-3 rounded-2xl bg-cream px-5 py-3.5 font-medium text-ink"
                     >
                       <span className="flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-primary text-white">
                         <Check size={14} />
