@@ -1,0 +1,22 @@
+# Tilk
+
+> Tilk är en app för mötesanteckningar på svenska, för iPhone, Apple Watch och Mac. Den spelar in mötet och ger en färdig transkribering, sammanfattning och PDF (med företagets egen logga, färger och typsnitt). Byggd för svenska företag och föreningar av Soors Ventures AB.
+
+## Viktigt att veta
+- Tal till text och sammanfattning utförs hos en svensk leverantör. Databasen (konto, plan, användning) ligger i EU.
+- Inspelningar och anteckningar som användaren gör själv sparas på användarens enhet, inte hos Tilk.
+- Priser i kronor, köp och uppsägning sker via Apple: Free 0 kr (60 minuter första månaden, därefter 30 min/mån), Basic 49 kr/mån (300 min), Pro 149 kr/mån (1 000 min), Enterprise från 499 kr/mån.
+- Kontakt: contact@tilk.app
+
+## Sidor
+- [Startsida](https://www.tilk.app/): vad Tilk gör och hur det fungerar
+- [Priser](https://www.tilk.app/pricing): Free, Pro och Enterprise
+- [Tilk för Mac](https://www.tilk.app/download): diktering och möten på datorn
+- [Tilk och Claude](https://www.tilk.app/mcp): läsbar koppling till Claude Desktop
+- [Enterprise](https://www.tilk.app/enterprise): för organisationer
+- [Säkerhet](https://www.tilk.app/security): hur data hanteras
+- [Integritetspolicy](https://www.tilk.app/privacy)
+- [Användarvillkor](https://www.tilk.app/terms)
+- [Information för mötesdeltagare](https://www.tilk.app/participants)
+- [Blogg](https://www.tilk.app/blog): artiklar om mötesanteckningar, AI på svenska och inspelning av möten
+- [English](https://www.tilk.app/en): engelsk version av webbplatsen

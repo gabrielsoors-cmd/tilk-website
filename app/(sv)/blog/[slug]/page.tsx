@@ -3,7 +3,7 @@ import { notFound } from 'next/navigation'
 import Navbar from '@/components/Navbar'
 import Footer from '@/components/Footer'
 import FinalCta from '@/components/home/FinalCta'
-import { buildMetadata } from '@/lib/seo'
+import { buildMetadata, SITE_URL } from '@/lib/seo'
 import { getAllPostSlugs, getPostBySlug } from '@/lib/blog'
 
 export async function generateStaticParams() {
@@ -30,8 +30,22 @@ export default async function BlogPostPage({ params }: { params: { slug: string 
   const post = await getPostBySlug(params.slug)
   if (!post) notFound()
 
+  const articleLd = {
+    '@context': 'https://schema.org',
+    '@type': 'Article',
+    headline: post.title,
+    description: post.description,
+    datePublished: post.date,
+    dateModified: post.date,
+    inLanguage: 'sv',
+    mainEntityOfPage: `${SITE_URL}/blog/${post.slug}`,
+    author: { '@type': 'Organization', name: 'Tilk', url: SITE_URL },
+    publisher: { '@type': 'Organization', name: 'Tilk', url: SITE_URL, logo: { '@type': 'ImageObject', url: `${SITE_URL}/favicon-192.png` } },
+  }
+
   return (
     <>
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(articleLd) }} />
       <Navbar />
       <main>
         <div className="mx-auto max-w-3xl px-4 pb-16 pt-28 sm:px-6 sm:pb-24 sm:pt-36">

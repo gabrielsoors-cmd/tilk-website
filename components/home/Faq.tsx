@@ -2,7 +2,7 @@
 
 import { useState } from 'react'
 import Link from 'next/link'
-import { AnimatePresence, motion } from 'framer-motion'
+import { motion } from 'framer-motion'
 import { Plus } from 'lucide-react'
 import Reveal from '@/components/motion/Reveal'
 import { content, Lang } from '@/lib/home-content'
@@ -10,8 +10,14 @@ import { content, Lang } from '@/lib/home-content'
 export default function Faq({ lang }: { lang: Lang }) {
   const t = content[lang].faq
   const [open, setOpen] = useState<number | null>(0)
+  const faqLd = {
+    '@context': 'https://schema.org',
+    '@type': 'FAQPage',
+    mainEntity: t.items.map((it) => ({ '@type': 'Question', name: it.q, acceptedAnswer: { '@type': 'Answer', text: it.a } })),
+  }
   return (
     <section className="px-4 py-16 sm:px-6 sm:py-24">
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqLd) }} />
       <div className="mx-auto max-w-3xl">
         <Reveal>
           <h2 className="text-center font-genty text-3xl font-medium text-ink sm:text-5xl">{t.title}</h2>
@@ -32,12 +38,12 @@ export default function Faq({ lang }: { lang: Lang }) {
                       <Plus size={18} />
                     </motion.span>
                   </button>
-                  <AnimatePresence initial={false}>
-                    {isOpen && (
+                  <div>
+                    {(
                       <motion.div
-                        initial={{ height: 0, opacity: 0 }}
-                        animate={{ height: 'auto', opacity: 1 }}
-                        exit={{ height: 0, opacity: 0 }}
+                        initial={false}
+                        animate={{ height: isOpen ? 'auto' : 0, opacity: isOpen ? 1 : 0 }}
+                        style={{ overflow: 'hidden' }}
                         transition={{ duration: 0.3, ease: [0.22, 1, 0.36, 1] }}
                       >
                         <div className="px-5 pb-5 text-ink/75 sm:px-6">
@@ -53,7 +59,7 @@ export default function Faq({ lang }: { lang: Lang }) {
                         </div>
                       </motion.div>
                     )}
-                  </AnimatePresence>
+                  </div>
                 </div>
               </Reveal>
             )

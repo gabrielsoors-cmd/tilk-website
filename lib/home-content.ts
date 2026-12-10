@@ -123,7 +123,7 @@ const sv = {
   },
   final: {
     title: 'Nästa möte kan skriva sig självt.',
-    sub: 'Ladda ned Tilk och prova de första minuterna gratis. Blir det inte bättre än det du har i dag har du förlorat ingenting.',
+    sub: 'Ladda ned Tilk idag och prova gratis.',
     cta: 'Prova gratis',
     cta2: 'Se priser',
   },
@@ -252,7 +252,7 @@ const en: Content = {
   },
   final: {
     title: 'Your next meeting can write itself.',
-    sub: 'Download Tilk and try the first minutes free. If it is not better than what you have today, you have lost nothing.',
+    sub: 'Download Tilk today and try it free.',
     cta: 'Try for free',
     cta2: 'See pricing',
   },
