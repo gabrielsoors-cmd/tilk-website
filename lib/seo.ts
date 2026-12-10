@@ -2,6 +2,7 @@ import type { Metadata } from 'next'
 
 export const SITE_URL = 'https://www.tilk.app'
 export const SITE_NAME = 'Tilk'
+export const OG_IMAGE = { url: `${SITE_URL}/images/og-default.png`, width: 1200, height: 630, alt: 'Tilk – mötesanteckningar på svenska' }
 
 interface PageSeoInput {
   /** Path with no leading/trailing slash, e.g. '' for home, 'pricing' for /pricing. */
@@ -40,11 +41,13 @@ export function buildMetadata({ path, title, description, lang }: PageSeoInput):
       siteName: SITE_NAME,
       locale: lang === 'en' ? 'en_US' : 'sv_SE',
       type: 'website',
+      images: [OG_IMAGE],
     },
     twitter: {
       card: 'summary_large_image',
       title,
       description,
+      images: [OG_IMAGE.url],
     },
   }
 }

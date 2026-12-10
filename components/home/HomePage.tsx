@@ -19,18 +19,35 @@ export default function HomePage({ lang }: { lang: Lang }) {
     '@type': 'SoftwareApplication',
     name: 'Tilk',
     applicationCategory: 'BusinessApplication',
-    operatingSystem: 'iOS',
+    operatingSystem: 'iOS, watchOS, macOS',
+    inLanguage: lang === 'sv' ? 'sv' : 'en',
+    publisher: { '@id': `${SITE_URL}/#organization` },
     url: SITE_URL,
     description:
       lang === 'sv'
         ? 'Mötesanteckningar på svenska för iPhone och Apple Watch: spela in, få en sammanfattning och en färdig PDF.'
         : 'Meeting notes in Swedish for iPhone and Apple Watch: record, get a summary and a finished PDF.',
-    offers: { '@type': 'Offer', price: '0', priceCurrency: 'SEK' },
-    author: { '@type': 'Organization', name: 'Soors Ventures AB' },
+    offers: [
+      { '@type': 'Offer', name: 'Free', price: '0', priceCurrency: 'SEK' },
+      { '@type': 'Offer', name: 'Pro', price: '149', priceCurrency: 'SEK' },
+      { '@type': 'Offer', name: 'Enterprise', price: '499', priceCurrency: 'SEK' },
+    ],
+  }
+  const orgLd = {
+    '@context': 'https://schema.org',
+    '@type': 'Organization',
+    '@id': `${SITE_URL}/#organization`,
+    name: 'Tilk',
+    legalName: 'Soors Ventures AB',
+    url: SITE_URL,
+    logo: `${SITE_URL}/favicon-192.png`,
+    email: 'contact@tilk.app',
+    sameAs: ['https://instagram.com/tilk.app', 'https://facebook.com/Tilk', 'https://threads.net/@tilk.app'],
   }
   return (
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(orgLd) }} />
       <Navbar />
       <main>
         <Hero lang={lang} />

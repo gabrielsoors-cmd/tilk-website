@@ -13,7 +13,7 @@ function priorityFor(path: string): number {
 export const dynamic = 'force-static'
 
 export default function sitemap(): MetadataRoute.Sitemap {
-  const now = new Date()
+  const now = new Date('2026-12-10')
   const entries: MetadataRoute.Sitemap = []
 
   for (const path of paths) {
