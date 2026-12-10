@@ -5,23 +5,23 @@ import type { LegalDoc as Doc, Block } from '@/lib/legal-content'
 const LINK_RE = /(https?:\/\/[^\s]+[^\s.,;)]|[\w.+-]+@[\w-]+\.[\w.-]*\w|tilk\.app\/[\w\-\/.]*\w)/g
 
 /** Turns URLs, e-mail addresses and tilk.app paths in plain text into links. */
-function rich(text: string): React.ReactNode[] {
+function rich(text: string, lang: 'sv' | 'en'): React.ReactNode[] {
   return text.split(LINK_RE).map((part, i) => {
     if (i % 2 === 0) return part
-    const href = part.startsWith('http') ? part : part.includes('@') ? `mailto:${part}` : `https://www.${part}`
+    const href = part.startsWith('http') ? part : part.includes('@') ? `mailto:${part}` : (lang === 'en' ? `/en${part.slice('tilk.app'.length)}` : part.slice('tilk.app'.length))
     return (
       <a key={i} href={href} className="font-medium text-primary-dark underline underline-offset-2 break-words">{part}</a>
     )
   })
 }
 
-function renderBlock(b: Block, i: number) {
-  if ('p' in b) return <p key={i} className="mb-4 leading-relaxed text-gray-600">{rich(b.p)}</p>
+function renderBlock(b: Block, i: number, lang: 'sv' | 'en') {
+  if ('p' in b) return <p key={i} className="mb-4 leading-relaxed text-gray-600">{rich(b.p, lang)}</p>
   if ('h3' in b) return <h3 key={i} className="mb-3 mt-8 text-xl font-bold text-gray-900 sm:text-2xl">{b.h3}</h3>
   if ('ul' in b)
     return (
       <ul key={i} className="mb-4 ml-4 list-disc space-y-2 pl-4 text-gray-600">
-        {b.ul.map((x, j) => (<li key={j}>{rich(x)}</li>))}
+        {b.ul.map((x, j) => (<li key={j}>{rich(x, lang)}</li>))}
       </ul>
     )
   return (
@@ -32,7 +32,7 @@ function renderBlock(b: Block, i: number) {
         </thead>
         <tbody>
           {b.table.rows.map((r, j) => (
-            <tr key={j}>{r.map((c, k) => (<td key={k} className="border-b border-gray-100 px-3 py-2 align-top">{rich(c)}</td>))}</tr>
+            <tr key={j}>{r.map((c, k) => (<td key={k} className="border-b border-gray-100 px-3 py-2 align-top">{rich(c, lang)}</td>))}</tr>
           ))}
         </tbody>
       </table>
@@ -51,7 +51,7 @@ export default function LegalPage({ doc, lang }: { doc: Doc; lang: 'sv' | 'en' }
           {doc.sections.map((s) => (
             <section key={s.h} className="mb-12">
               <h2 className="mb-4 text-2xl font-bold text-gray-900 sm:text-3xl">{s.h}</h2>
-              {s.blocks.map(renderBlock)}
+              {s.blocks.map((b, i) => renderBlock(b, i, lang))}
             </section>
           ))}
         </div>
