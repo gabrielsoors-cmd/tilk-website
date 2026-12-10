@@ -2,7 +2,7 @@ import type { MetadataRoute } from 'next'
 import { SITE_URL } from '@/lib/seo'
 import { getAllPostsMeta } from '@/lib/blog'
 
-const paths = ['', 'download', 'pricing', 'enterprise', 'contact', 'privacy', 'terms', 'security', 'produktinformation']
+const paths = ['', 'download', 'mcp', 'pricing', 'enterprise', 'contact', 'privacy', 'terms', 'security', 'produktinformation', 'cookies', 'participants']
 
 function priorityFor(path: string): number {
   if (path === '') return 1

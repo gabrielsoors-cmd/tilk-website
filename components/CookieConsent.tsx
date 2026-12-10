@@ -10,6 +10,38 @@ declare global {
 }
 
 const STORAGE_KEY = 'tilk_cookie_consent'
+const GA_ID = 'G-E9TS1S6Q1E'
+
+/** Loads Google Analytics. Called only after the visitor has accepted analytics. */
+function loadAnalytics() {
+  if (typeof window === 'undefined' || document.getElementById('ga-script')) return
+  const w = window as any
+  w.dataLayer = w.dataLayer || []
+  if (!w.gtag) w.gtag = function () { w.dataLayer.push(arguments) }
+  w.gtag('consent', 'update', { analytics_storage: 'granted' })
+  const el = document.createElement('script')
+  el.id = 'ga-script'
+  el.async = true
+  el.src = `https://www.googletagmanager.com/gtag/js?id=${GA_ID}`
+  document.head.appendChild(el)
+  w.gtag('js', new Date())
+  w.gtag('config', GA_ID)
+}
+
+/** Removes Google Analytics cookies (best effort) and reloads if analytics had been loaded. */
+function unloadAnalytics() {
+  const loaded = !!document.getElementById('ga-script')
+  const host = location.hostname
+  const domains = [host, '.' + host, '.' + host.replace(/^www\./, '')]
+  document.cookie.split(';').forEach((c) => {
+    const name = c.split('=')[0].trim()
+    if (name === '_ga' || name.startsWith('_ga_') || name === '_gid') {
+      domains.forEach((d) => { document.cookie = `${name}=; expires=Thu, 01 Jan 1970 00:00:00 GMT; path=/; domain=${d}` })
+      document.cookie = `${name}=; expires=Thu, 01 Jan 1970 00:00:00 GMT; path=/`
+    }
+  })
+  if (loaded) location.reload()
+}
 
 interface CookieConsentProps {
   lang: 'sv' | 'en'
@@ -37,16 +69,17 @@ export default function CookieConsent({ lang }: CookieConsentProps) {
   const basePath = lang === 'en' ? '/en' : ''
 
   const applyConsent = (analyticsGranted: boolean) => {
-    if (typeof window !== 'undefined' && window.gtag) {
-      window.gtag('consent', 'update', {
-        analytics_storage: analyticsGranted ? 'granted' : 'denied',
-      })
-    }
     localStorage.setItem(
       STORAGE_KEY,
       JSON.stringify({ analytics: analyticsGranted, timestamp: Date.now() })
     )
     setVisible(false)
+    if (analyticsGranted) {
+      loadAnalytics()
+    } else {
+      if (window.gtag) window.gtag('consent', 'update', { analytics_storage: 'denied' })
+      unloadAnalytics()
+    }
   }
 
   useEffect(() => {
@@ -56,9 +89,7 @@ export default function CookieConsent({ lang }: CookieConsentProps) {
     } else {
       try {
         const parsed = JSON.parse(stored)
-        if (parsed.analytics && window.gtag) {
-          window.gtag('consent', 'update', { analytics_storage: 'granted' })
-        }
+        if (parsed.analytics) loadAnalytics()
       } catch {
         setVisible(true)
       }
