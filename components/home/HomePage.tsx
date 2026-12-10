@@ -5,6 +5,7 @@ import ProofStats from '@/components/home/ProofStats'
 import Bento from '@/components/home/Bento'
 import PdfShowcase from '@/components/home/PdfShowcase'
 import Steps from '@/components/home/Steps'
+import ClaudeSection from '@/components/home/ClaudeSection'
 import UseCases from '@/components/home/UseCases'
 import DataTrust from '@/components/home/DataTrust'
 import Pricing from '@/components/home/Pricing'
@@ -56,6 +57,7 @@ export default function HomePage({ lang }: { lang: Lang }) {
         <PdfShowcase lang={lang} />
         <Steps lang={lang} />
         <UseCases lang={lang} />
+        <ClaudeSection lang={lang} />
         <DataTrust lang={lang} />
         <Pricing lang={lang} compact />
         <Faq lang={lang} />

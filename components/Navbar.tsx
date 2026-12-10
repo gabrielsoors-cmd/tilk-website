@@ -48,7 +48,7 @@ export default function Navbar() {
   }, [open])
 
   const svPath = isEnglish ? pathname.replace(/^\/en/, '') || '/' : pathname
-  const enPath = isEnglish ? pathname : `/en${pathname === '/' ? '' : pathname}`
+  const enPath = isEnglish ? pathname : pathname === '/' || pathname.startsWith('/blog') ? '/en' : `/en${pathname}`
   const href = (h: string) => (h.startsWith('/#') ? `${base || ''}${h}`.replace(/^\/en\/#/, '/en#') : `${base}${h}`)
 
   return (

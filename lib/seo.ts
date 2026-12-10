@@ -22,17 +22,16 @@ export function buildMetadata({ path, title, description, lang }: PageSeoInput):
   const svUrl = path ? `${SITE_URL}/${path}` : SITE_URL
   const enUrl = path ? `${SITE_URL}/en/${path}` : `${SITE_URL}/en`
   const canonical = lang === 'en' ? enUrl : svUrl
+  // The blog only exists in Swedish, so it has no English alternate.
+  const svOnly = path === 'blog' || path.startsWith('blog/')
+  const languages = svOnly ? { sv: svUrl, 'x-default': svUrl } : { sv: svUrl, en: enUrl, 'x-default': svUrl }
 
   return {
     title,
     description,
     alternates: {
       canonical,
-      languages: {
-        sv: svUrl,
-        en: enUrl,
-        'x-default': svUrl,
-      },
+      languages,
     },
     openGraph: {
       title,

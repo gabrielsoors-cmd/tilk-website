@@ -12,7 +12,7 @@ export default function Steps({ lang }: { lang: Lang }) {
   const height = useTransform(scrollYProgress, [0, 1], ['0%', '100%'])
 
   return (
-    <section id="hur" className="bg-ink px-4 py-20 text-white sm:px-6 sm:py-28">
+    <section id="hur" className="bg-ink px-5 py-20 text-white sm:px-6 sm:py-28">
       <div className="mx-auto max-w-3xl">
         <Reveal className="text-center">
           <p className="text-sm font-semibold uppercase tracking-wider text-primary">{t.eyebrow}</p>

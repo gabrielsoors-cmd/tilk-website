@@ -15,7 +15,7 @@ export default function FinalCta({ lang }: { lang: Lang }) {
   const y1 = useTransform(scrollYProgress, [0, 1], [60, -60])
   const y2 = useTransform(scrollYProgress, [0, 1], [-40, 80])
   return (
-    <section ref={ref} className="relative overflow-hidden bg-ink px-4 py-24 text-center text-white sm:px-6 sm:py-32">
+    <section ref={ref} className="relative overflow-hidden bg-ink px-5 py-24 text-center text-white sm:px-6 sm:py-32">
       <motion.div aria-hidden style={{ y: y1 }} className="absolute -left-24 top-0 h-80 w-80 rounded-full bg-primary/40 blur-3xl" />
       <motion.div aria-hidden style={{ y: y2 }} className="absolute -right-24 bottom-0 h-96 w-96 rounded-full bg-primary/30 blur-3xl" />
       <Reveal className="relative mx-auto max-w-2xl">

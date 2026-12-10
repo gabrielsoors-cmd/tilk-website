@@ -8,7 +8,7 @@ const ICONS = [Smartphone, MapPin, ShieldCheck]
 export default function DataTrust({ lang }: { lang: Lang }) {
   const t = content[lang].data
   return (
-    <section className="px-4 py-6 sm:px-6 sm:py-10">
+    <section className="px-5 py-6 sm:px-6 sm:py-10">
       <div className="relative mx-auto max-w-6xl overflow-hidden rounded-[32px] bg-primary px-6 py-14 text-white sm:px-14 sm:py-20">
         <div aria-hidden className="absolute -right-20 -top-20 h-80 w-80 rounded-full bg-white/10 blur-3xl animate-blob" />
         <div aria-hidden className="absolute -bottom-24 -left-10 h-72 w-72 rounded-full bg-ink/20 blur-3xl animate-blob [animation-delay:-8s]" />

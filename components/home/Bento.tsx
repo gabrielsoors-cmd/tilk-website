@@ -101,7 +101,7 @@ function Visual({ k }: { k: string }) {
 export default function Bento({ lang }: { lang: Lang }) {
   const t = content[lang].bento
   return (
-    <section id="funktioner" className="scroll-mt-20 px-4 py-20 sm:px-6 sm:py-28">
+    <section id="funktioner" className="scroll-mt-20 px-5 py-24 sm:px-6 sm:py-28">
       <div className="mx-auto max-w-6xl">
         <Reveal className="text-center">
           <p className="text-sm font-semibold uppercase tracking-wider text-primary-dark">{t.eyebrow}</p>
@@ -109,12 +109,12 @@ export default function Bento({ lang }: { lang: Lang }) {
           <p className="mx-auto mt-4 max-w-2xl text-lg text-ink/70">{t.sub}</p>
         </Reveal>
 
-        <div className="mt-12 grid gap-4 sm:grid-cols-2 sm:gap-5 lg:grid-cols-3">
+        <div className="mt-12 grid gap-5 sm:grid-cols-2 sm:gap-5 lg:grid-cols-3">
           {t.items.map((it, i) => {
             const Icon = ICONS[it.k]
             return (
               <Reveal key={it.k} delay={(i % 3) * 0.08}>
-                <Spotlight className="h-full rounded-[24px] border border-ink/10 bg-white p-6 shadow-card transition-all duration-300 hover:-translate-y-1 hover:border-primary/40 sm:p-7">
+                <Spotlight className="h-full rounded-[24px] border border-ink/10 bg-white p-7 shadow-card transition-all duration-300 hover:-translate-y-1 hover:border-primary/40 sm:p-7">
                   <div className="flex items-start justify-between">
                     <span className="flex h-11 w-11 items-center justify-center rounded-2xl bg-primary text-white shadow-lg shadow-primary/30">
                       <Icon size={22} />
