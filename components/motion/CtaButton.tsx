@@ -7,12 +7,14 @@ export default function CtaButton({
   variant = 'primary',
   external = true,
   className = '',
+  onClick,
 }: {
   href: string
   children: React.ReactNode
   variant?: 'primary' | 'light' | 'ghost'
   external?: boolean
   className?: string
+  onClick?: () => void
 }) {
   const styles = {
     primary: 'bg-primary text-white shadow-lg shadow-primary/30 hover:bg-primary-dark',
@@ -22,6 +24,7 @@ export default function CtaButton({
   return (
     <a
       href={href}
+      onClick={onClick}
       {...(external ? { target: '_blank', rel: 'noopener noreferrer' } : {})}
       className={`group relative inline-flex items-center justify-center gap-2 overflow-hidden rounded-full px-7 py-4 text-base font-semibold transition-all duration-300 hover:-translate-y-0.5 active:translate-y-0 ${styles} ${className}`}
     >

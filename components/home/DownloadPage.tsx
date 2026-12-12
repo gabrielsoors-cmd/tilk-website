@@ -1,9 +1,9 @@
-import { Download, Mic, MonitorSmartphone, Sparkles, ShieldCheck } from 'lucide-react'
+import { Mic, MonitorSmartphone, Sparkles, ShieldCheck } from 'lucide-react'
 import Navbar from '@/components/Navbar'
 import Footer from '@/components/Footer'
 import Reveal from '@/components/motion/Reveal'
 import Spotlight from '@/components/motion/Spotlight'
-import CtaButton from '@/components/motion/CtaButton'
+import DownloadButton from '@/components/home/DownloadButton'
 import FinalCta from '@/components/home/FinalCta'
 import { MAC_DOWNLOAD_URL } from '@/lib/plans'
 import type { Lang } from '@/lib/home-content'
@@ -83,10 +83,7 @@ export default function DownloadPage({ lang }: { lang: Lang }) {
             <h1 className="font-genty text-4xl font-medium text-ink text-balance sm:text-6xl">{t.h1}</h1>
             <p className="mx-auto mt-5 max-w-xl text-lg text-ink/70 sm:text-xl">{t.sub}</p>
             <div className="mt-9 flex justify-center">
-              <CtaButton href={MAC_DOWNLOAD_URL} external={false}>
-                <Download size={20} aria-hidden />
-                {t.cta}
-              </CtaButton>
+              <DownloadButton href={MAC_DOWNLOAD_URL} label={t.cta} lang={lang} />
             </div>
             <p className="mx-auto mt-5 flex max-w-xl items-start justify-center gap-2 text-sm text-ink/65">
               <ShieldCheck size={18} aria-hidden className="mt-0.5 shrink-0 text-primary-dark" />

@@ -13,6 +13,8 @@ const LINKS = {
   sv: [
     { href: '/#funktioner', label: 'Funktioner' },
     { href: '/pricing', label: 'Priser' },
+    { href: '/download', label: 'Tilk för dator' },
+    { href: '/mcp', label: 'Tilk MCP' },
     { href: '/enterprise', label: 'Enterprise' },
     { href: '/blog', label: 'Blogg' },
     { href: '/contact', label: 'Kontakt' },
@@ -20,6 +22,8 @@ const LINKS = {
   en: [
     { href: '/#funktioner', label: 'Features' },
     { href: '/pricing', label: 'Pricing' },
+    { href: '/download', label: 'Tilk for computer' },
+    { href: '/mcp', label: 'Tilk MCP' },
     { href: '/enterprise', label: 'Enterprise' },
     { href: '/contact', label: 'Contact' },
   ],
@@ -67,7 +71,7 @@ export default function Navbar() {
             <Image src="/images/tilk-icon.svg" alt="Tilk" width={32} height={32} className="h-8 w-8" priority />
           </Link>
 
-          <div className="hidden items-center gap-1 md:flex">
+          <div className="hidden items-center gap-1 lg:flex">
             {links.map((l) => (
               <Link key={l.href} href={href(l.href)} className="rounded-full px-3.5 py-2 text-sm font-medium text-ink/70 transition hover:bg-primary/10 hover:text-ink">
                 {l.label}
@@ -85,13 +89,13 @@ export default function Navbar() {
               href={APP_STORE_URL}
               target="_blank"
               rel="noopener noreferrer"
-              className="hidden rounded-full bg-primary px-5 py-2.5 text-sm font-semibold text-white shadow-md shadow-primary/30 transition hover:bg-primary-dark md:inline-flex"
+              className="hidden rounded-full bg-primary px-5 py-2.5 text-sm font-semibold text-white shadow-md shadow-primary/30 transition hover:bg-primary-dark lg:inline-flex"
             >
               {isEnglish ? 'Try for free' : 'Prova gratis'}
             </a>
             <button
               onClick={() => setOpen((v) => !v)}
-              className="flex h-10 w-10 items-center justify-center rounded-full text-ink md:hidden"
+              className="flex h-10 w-10 items-center justify-center rounded-full text-ink lg:hidden"
               aria-label={open ? (isEnglish ? 'Close menu' : 'Stäng meny') : isEnglish ? 'Open menu' : 'Öppna meny'}
               aria-expanded={open}
             >
@@ -107,7 +111,7 @@ export default function Navbar() {
               animate={{ opacity: 1, y: 0, scale: 1 }}
               exit={{ opacity: 0, y: -10, scale: 0.98 }}
               transition={{ duration: 0.22 }}
-              className="mx-auto mt-2 max-w-5xl rounded-3xl border border-ink/10 bg-white/95 p-4 shadow-card backdrop-blur-xl md:hidden"
+              className="mx-auto mt-2 max-w-5xl rounded-3xl border border-ink/10 bg-white/95 p-4 shadow-card backdrop-blur-xl lg:hidden"
             >
               <div className="flex flex-col">
                 {links.map((l, i) => (
