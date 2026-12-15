@@ -96,7 +96,7 @@ const sv = {
       },
   pricing: {
     eyebrow: 'Priser',
-    title: 'Börja gratis. Växa när du vill.',
+    title: 'Börja gratis. Väx när det passar dig.',
     sub: 'Alla priser i kronor. Du köper och avslutar via Apple.',
     per: '/mån',
     popular: 'Mest valt',
@@ -123,9 +123,12 @@ const sv = {
   },
   final: {
     title: 'Nästa möte kan skriva sig självt.',
-    sub: 'Ladda ned Tilk idag och prova gratis.',
+    sub: 'Ladda ned Tilk idag och prova gratis eller boka en demo, så visar vi dig hur appen funkar.',
     cta: 'Prova gratis',
     cta2: 'Se priser',
+    demo: 'Boka en demo',
+    demoSubject: 'Boka en demo av Tilk',
+    demoBody: 'Hej Gabriel,\n\nJag vill gärna boka en demo av Tilk.\n\nNamn:\nFöretag eller förening:\nAntal personer:\nPassande tider:\n\nVänliga hälsningar',
   },
 }
 
@@ -225,7 +228,7 @@ const en: Content = {
       },
   pricing: {
     eyebrow: 'Pricing',
-    title: 'Start free. Grow when you want.',
+    title: 'Start free. Grow when it suits you.',
     sub: 'All prices in Swedish kronor. You buy and cancel through Apple.',
     per: '/mo',
     popular: 'Most popular',
@@ -252,9 +255,12 @@ const en: Content = {
   },
   final: {
     title: 'Your next meeting can write itself.',
-    sub: 'Download Tilk today and try it free.',
+    sub: 'Download Tilk today and try it free, or book a demo and we will show you how the app works.',
     cta: 'Try for free',
     cta2: 'See pricing',
+    demo: 'Book a demo',
+    demoSubject: 'Book a Tilk demo',
+    demoBody: 'Hi Gabriel,\n\nI would like to book a demo of Tilk.\n\nName:\nCompany or organisation:\nNumber of people:\nSuitable times:\n\nBest regards',
   },
 }
 
