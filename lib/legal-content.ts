@@ -23,8 +23,8 @@ export interface LegalDoc {
   sections: { h: string; blocks: Block[] }[]
 }
 
-export const LEGAL_UPDATED_SV = '7 december 2026'
-export const LEGAL_UPDATED_EN = '7 December 2026'
+export const LEGAL_UPDATED_SV = '16 december 2026'
+export const LEGAL_UPDATED_EN = '16 December 2026'
 
 /* ───────────────────────── Integritetspolicy (sv) ───────────────────────── */
 
@@ -71,6 +71,7 @@ export const PRIVACY_SV: LegalDoc = {
               ['Köpinformation från Apple (prenumerationsstatus)', 'Låsa upp betalda funktioner', 'Avtal'],
               ['Teknisk information (appversion, enhetstyp, felmeddelanden, tekniska driftloggar) och en hashad IP-adress när en datorkoppling startas', 'Drift, säkerhet, felsökning och skydd mot missbruk', 'Berättigat intresse'],
               ['Användningsräknare vid diktering (antal och tid, inte innehållet)', 'Hålla gränser i din plan och skydda mot missbruk', 'Avtal; berättigat intresse'],
+              ['Valfria svar i introduktionen (vad du vill använda Tilk till, vad som är viktigast och hur du hörde om Tilk). De skickas en gång som en anonym räknare, bara om du svarar: utan kontoidentifierare, enhetsidentifierare eller exakt tid', 'Förstå vilka behov och kanaler som är viktiga och förbättra Tilk', 'Berättigat intresse (art. 6.1 f)'],
               ['E-postadress och namn om du själv anger dem, eller om du ingår i en företagsorganisation som får e-post från oss (t.ex. inbjudan)', 'Support och organisationsadministration', 'Avtal; berättigat intresse'],
               ['Mikrofonåtkomst (telefon och dator)', 'Spela in och diktera', 'Behörigheten i operativsystemet är tekniskt tillstånd, inte ett samtycke enligt GDPR. Behandlingen sker för att leverera funktionen (avtal). Stänger du av behörigheten fungerar inte inspelning och diktering.'],
               ['Besöksstatistik på webbplatsen, om du tillåter den i cookie-rutan', 'Förstå hur webbplatsen används och förbättra den', 'Samtycke (art. 6.1 a)'],
@@ -150,6 +151,7 @@ export const PRIVACY_SV: LegalDoc = {
               ['Konto- och planuppgifter', 'Så länge kontot finns; raderas när du raderar kontot'],
               ['Gratiskonton utan organisation eller betalande plan som varit inaktiva i 90 dagar', 'Raderas automatiskt; avisering på telefonen 15 dagar innan'],
               ['Hash av enhetens identifierare och antal använda minuter, efter att ett gratiskonto raderats', 'Högst 6 månader, sedan raderas raden automatiskt. Går inte att koppla till dig eller något innehåll'],
+              ['Anonyma svar från introduktionen', 'Sparas som dagliga räknare utan koppling till dig. Eftersom de inte går att knyta till dig kan vi inte radera just ditt svar'],
               ['Hashad IP-adress (datorkoppling)', 'Högst ett dygn'],
               ['Tekniska driftloggar', 'Kort tid (några dagar)'],
               ['Bokföringsunderlag för köp', 'Enligt bokföringslagen (normalt 7 år), hos Apple'],
@@ -249,6 +251,7 @@ export const PRIVACY_EN: LegalDoc = {
               ['Purchase information from Apple (subscription status)', 'Unlock paid features', 'Contract'],
               ['Technical information (app version, device type, error messages, technical operating logs) and a hashed IP address when a computer pairing starts', 'Operation, security, troubleshooting and abuse protection', 'Legitimate interest'],
               ['Usage counters for dictation (number and duration, not the content)', 'Enforce plan limits and protect against abuse', 'Contract; legitimate interest'],
+              ['Optional answers in the introduction (what you want to use Tilk for, what matters most and how you heard about Tilk). They are sent once as an anonymous counter, only if you answer: with no account identifier, device identifier or exact time', 'Understand which needs and channels matter and improve Tilk', 'Legitimate interest (Art. 6(1)(f))'],
               ['Email address and name if you provide them, or if you belong to a company organisation that receives email from us (for example an invitation)', 'Support and organisation administration', 'Contract; legitimate interest'],
               ['Microphone access (phone and computer)', 'Record and dictate', 'The operating system permission is technical access, not consent under the GDPR. The processing takes place to deliver the feature (contract). If you turn the permission off, recording and dictation do not work.'],
               ['Visitor statistics on the website, if you allow them in the cookie banner', 'Understand how the website is used and improve it', 'Consent (Art. 6(1)(a))'],
@@ -328,6 +331,7 @@ export const PRIVACY_EN: LegalDoc = {
               ['Account and plan data', 'As long as the account exists; deleted when you delete the account'],
               ['Free accounts without an organisation or paid plan that have been inactive for 90 days', 'Deleted automatically; notification on the phone 15 days before'],
               ['Hash of the device identifier and the number of minutes used, after a free account has been deleted', 'At most 6 months, then the row is deleted automatically. Cannot be linked to you or any content'],
+              ['Anonymous answers from the introduction', 'Kept as daily counters with no link to you. Because they cannot be linked to you, we cannot delete your individual answer'],
               ['Hashed IP address (computer pairing)', 'At most one day'],
               ['Technical operating logs', 'A short time (a few days)'],
               ['Accounting records for purchases', 'As required by the Swedish Bookkeeping Act (normally 7 years), at Apple'],
